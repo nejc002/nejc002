@@ -1,6 +1,6 @@
 # Hi, I'm Nejc 👋
 
-Former military officer and mechatronics technician, building a career in **industrial automation, PLC programming and RPA**. Passionate about automation, AI and technology.
+Former military officer and mechatronics technician, passionate about automation, AI and technology.
 
 ## What I'm learning
 - **PLC & HMI/SCADA:** Allen-Bradley (RSLogix 500/5000, CCW), CODESYS/ABB Automation Builder, IEC 61131-3 (LD, FBD, SFC, ST)
