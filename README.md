@@ -9,7 +9,8 @@ Former military officer and mechatronics technician, building a career in **indu
 - **Data:** Python, pandas (Codecademy Data Analytics path)
 
 ## Background
-- B.Sc. (VS) in Management
+- B.Sc. in Management
+- Mechatronics technician
 - Mechanical installations installer
 - Hands-on experience in manufacturing and logistics
 
