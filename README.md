@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nejc 👋
 
-<!--
-**nejc002/nejc002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Former military officer and mechatronics technician, building a career in **industrial automation, PLC programming and RPA**. Passionate about automation, AI and technology.
 
-Here are some ideas to get you started:
+## What I'm learning
+- **PLC & HMI/SCADA:** Allen-Bradley (RSLogix 500/5000, CCW), CODESYS/ABB Automation Builder, IEC 61131-3 (LD, FBD, SFC, ST)
+- **RPA:** UiPath
+- **Programming:** Harvard CS50x and CS50 AI (C, Python, SQL)
+- **Data:** Python, pandas (Codecademy Data Analytics path)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+- B.Sc. (VS) in Management
+- Mechanical installations installer
+- Hands-on experience in manufacturing and logistics
+
+## Projects
+- [Codecademy Data Analytics projects](https://github.com/nejc002/Codecademy-Projects)
+- CS50 projects – coming soon
+
+📫 [LinkedIn](https://www.linkedin.com/in/mnejc) · [X](https://x.com/Nejc_Marinic)
